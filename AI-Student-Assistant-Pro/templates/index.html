@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><head>
+<title>AI Student Assistant Pro</title>
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<div class="container">
+<h1>🎓 AI Student Assistant</h1>
+<p>Homework • Study Help • Notes Summary • Coding • Quiz Maker</p>
+
+<form action="/ask" method="post">
+<textarea name="prompt" placeholder="Ask anything... Explain photosynthesis, make a quiz, summarize notes..." required></textarea>
+<button>Ask AI</button>
+</form>
+
+<div class="cards">
+<form action="/ask" method="post">
+<input type="hidden" name="prompt" value="Create a 5-question quiz on Python basics">
+<button>Generate Quiz</button></form>
+
+<form action="/ask" method="post">
+<input type="hidden" name="prompt" value="Create a study timetable for exams">
+<button>Study Planner</button></form>
+
+<form action="/ask" method="post">
+<input type="hidden" name="prompt" value="Explain recursion in simple words">
+<button>Explain Topic</button></form>
+</div>
+
+<pre>{{reply}}</pre>
+</div></body></html>
